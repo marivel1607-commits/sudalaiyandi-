@@ -1,0 +1,1 @@
+Printing a black heart emoji print("\U0001F5A4")
